@@ -2,6 +2,8 @@
 
 ## Survey design/proposal info
 
+## Observing status
+
 ## Known pulsar redetections
 
 ## Pipeline stuff
